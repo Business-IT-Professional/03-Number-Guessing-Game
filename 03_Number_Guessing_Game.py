@@ -4,7 +4,7 @@ import random
 
 print("Note! Guess the Number in Between 0 to 20")
 user_guess = int(input("Guess the Number:"))
-num_guess = random.randrange(1,2)
+num_guess = random.randrange(0,20)
 var = 0
 if user_guess == num_guess:
             print("Hi! you guessed it right, nice")
